@@ -16,7 +16,7 @@ jobs:
       contents: write   # create GitHub Releases
       id-token: write   # enables npm provenance
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0   # full history so release notes can diff against the previous tag
 
